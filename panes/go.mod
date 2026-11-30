@@ -12,7 +12,7 @@ go 1.26.6
 require (
 	github.com/0magnet/afero v1.15.1-0.20261003211811-482680d00992
 	github.com/0magnet/calvin v0.0.1-0.20261125222219-4228c77b6748
-	github.com/0magnet/desk v0.0.3-0.20261128142903-e09eb76b9708
+	github.com/0magnet/desk v0.0.3-0.20261129143406-81f0af436809
 	github.com/0magnet/seat v0.0.0-20261123110925-c4459967b4de
 	github.com/0magnet/sh/v3 v3.13.2-0.20261024150911-145e01c63128
 	github.com/0magnet/websh v0.0.1-0.20261128195057-47d4c20aba7c
