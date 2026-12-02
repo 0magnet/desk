@@ -8,10 +8,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/0magnet/sh/v3/interp"
 	"github.com/0magnet/websh/shell"
 	"github.com/0magnet/websh/web"
 	xterm "github.com/0magnet/xterm-go"
+	"mvdan.cc/sh/v3/interp"
 
 	"github.com/0magnet/desk"
 	"github.com/0magnet/desk/panes/hostterm"

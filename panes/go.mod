@@ -14,12 +14,12 @@ require (
 	github.com/0magnet/calvin v0.0.1-0.20261125222219-4228c77b6748
 	github.com/0magnet/desk v0.0.3-0.20261130171522-dcd47363e628
 	github.com/0magnet/seat v0.0.0-20261123110925-c4459967b4de
-	github.com/0magnet/sh/v3 v3.13.2-0.20261024150911-145e01c63128
-	github.com/0magnet/websh v0.0.1-0.20261128195057-47d4c20aba7c
+	github.com/0magnet/websh v0.0.1-0.20261202193304-984105f67b56
 	github.com/0magnet/xterm-go v0.0.1-0.20261123110635-ef9c274ca8f7
 	github.com/creack/pty v1.1.24
 	github.com/spf13/cobra v1.10.2
 	golang.org/x/net v0.63.0
+	mvdan.cc/sh/v3 v3.15.0
 )
 
 require (
