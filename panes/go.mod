@@ -12,9 +12,9 @@ go 1.27.0
 require (
 	github.com/0magnet/afero v1.15.1-0.20261003211811-482680d00992
 	github.com/0magnet/calvin v0.0.1-0.20261202204712-d5f13fc85265
-	github.com/0magnet/desk v0.0.3-0.20261203052418-4eeafd08f6f0
+	github.com/0magnet/desk v0.0.3-0.20261204024912-38b4d678a595
 	github.com/0magnet/seat v0.0.0-20261123110925-c4459967b4de
-	github.com/0magnet/websh v0.0.1-0.20261204024156-b5605da3906a
+	github.com/0magnet/websh v0.0.1-0.20261204025519-d2e7d2746ed4
 	github.com/0magnet/xterm-go v0.0.1-0.20261203195939-e75915bb1d28
 	github.com/creack/pty v1.1.24
 	github.com/spf13/cobra v1.10.2
