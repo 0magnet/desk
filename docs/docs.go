@@ -30,7 +30,7 @@ import (
 	"io/fs"
 )
 
-//go:embed index.html wasm_exec.js CNAME desk-demo.png desk-goda-graph.svg
+//go:embed index.html jsfs.js wasm_exec.js CNAME desk-demo.png desk-goda-graph.svg
 var shell embed.FS
 
 // FS returns the demo shell: index.html, its wasm_exec.js loader, and the

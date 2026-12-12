@@ -13,7 +13,7 @@ import (
 	"io/fs"
 )
 
-//go:embed index.html wasm_exec.js desk.wasm
+//go:embed index.html jsfs.js wasm_exec.js desk.wasm
 var assets embed.FS
 
 // FS returns the complete demo — page, loader and wasm — ready for

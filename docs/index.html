@@ -48,11 +48,17 @@
 </div>
 <!-- seo:end -->
 <div id="desktop"><div id="boot">loading…</div></div>
+<script src="jsfs.js"></script>
 <script src="wasm_exec.js"></script>
 <script>
   const go = new Go();
   const boot = document.getElementById("boot");
-  WebAssembly.instantiateStreaming(fetch("desk.wasm"), go.importObject)
+  // bottle's jsfs keeps the files in IndexedDB; the desk starts once the
+  // saved tree is back, and seeds only when there was none.
+  const restore = globalThis.jsfs
+    ? jsfs.persist.enable("desk").then((r) => { globalThis.deskFSRestored = r.restored; }, () => {})
+    : Promise.resolve();
+  restore.then(() => WebAssembly.instantiateStreaming(fetch("desk.wasm"), go.importObject))
     .then((r) => { boot.remove(); return go.run(r.instance); })
     .catch((e) => { boot.textContent = "failed to load: " + e; });
 </script>
