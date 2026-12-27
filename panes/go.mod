@@ -15,7 +15,7 @@ require (
 	github.com/0magnet/desk v0.0.3-0.20261225123527-9f1c98124ca8
 	github.com/0magnet/seat v0.0.0-20261123110925-c4459967b4de
 	github.com/0magnet/websh v0.0.1-0.20261226115145-db2d6423c71e
-	github.com/0magnet/xterm-go v0.0.1-0.20261222043803-6fa4fe1f35f3
+	github.com/0magnet/xterm-go v0.0.1-0.20261227102534-4296edb18984
 	github.com/creack/pty v1.1.24
 	github.com/spf13/cobra v1.10.2
 	golang.org/x/net v0.65.0

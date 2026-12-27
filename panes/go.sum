@@ -14,8 +14,8 @@ github.com/0magnet/websh v0.0.1-0.20261226115145-db2d6423c71e h1:F2IfHDn5eMdBaeV
 github.com/0magnet/websh v0.0.1-0.20261226115145-db2d6423c71e/go.mod h1:aXU8TZ6KOZqLVGRz814/7rL/GS0TXlPw4vFnVeMEl+s=
 github.com/0magnet/winbox-go v0.0.1-0.20261226114950-4781ba1ead5d h1:QNji+KUF/hrCwDbwNRXWBsH0oZ8daHysVbzWMWqAQw0=
 github.com/0magnet/winbox-go v0.0.1-0.20261226114950-4781ba1ead5d/go.mod h1:uS344BNX1O+Q584I39btush42PpbwgKrP2NA/yfUX3A=
-github.com/0magnet/xterm-go v0.0.1-0.20261222043803-6fa4fe1f35f3 h1:rYWWyNnzpY5vmZRrV1EHS2097AysJtxkFoQUk3RljOE=
-github.com/0magnet/xterm-go v0.0.1-0.20261222043803-6fa4fe1f35f3/go.mod h1:W6c6ofSTsxXuQEr1rSZ3qmfOj5a3LGB3uLQBL0/TiKc=
+github.com/0magnet/xterm-go v0.0.1-0.20261227102534-4296edb18984 h1:n5Hxk5tPsqz6nb5KuXzLKHcCADig15uVY/3wzmU+I3w=
+github.com/0magnet/xterm-go v0.0.1-0.20261227102534-4296edb18984/go.mod h1:W6c6ofSTsxXuQEr1rSZ3qmfOj5a3LGB3uLQBL0/TiKc=
 github.com/benhoyt/goawk v1.34.0 h1:/5iVlJsw7rfNVoJ730QCbxsPgIsrE+FXpSrQAY27anQ=
 github.com/benhoyt/goawk v1.34.0/go.mod h1:jXTQxBxtQ0VsjFqc8dw7tIJj3SDzQN8kcdMq7r83/ZA=
 github.com/clipperhouse/uax29/v2 v2.7.0 h1:+gs4oBZ2gPfVrKPthwbMzWZDaAFPGYK72F0NJv2v7Vk=
