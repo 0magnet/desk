@@ -12,11 +12,11 @@ go 1.27.0
 require (
 	github.com/0magnet/afero v1.15.1-0.20261003211811-482680d00992
 	github.com/0magnet/calvin v0.0.1-0.20261209190639-8ddf7a030c9a
-	github.com/0magnet/desk v0.0.3-0.20261230131222-163f7a9e9dad
+	github.com/0magnet/desk v0.0.3-0.20261231133059-931ae7a29e4a
 	github.com/0magnet/seat v0.0.0-20261123110925-c4459967b4de
-	github.com/0magnet/websh v0.0.1-0.20261231132118-d228a4025d5d
+	github.com/0magnet/websh v0.0.1-0.20270101135317-a06eea833150
 	github.com/0magnet/xterm-go v0.0.1-0.20261227102636-f2e36c7e4839
-	github.com/creack/pty v1.1.24
+	github.com/creack/pty v1.1.25
 	github.com/spf13/cobra v1.10.2
 	golang.org/x/net v0.65.0
 	mvdan.cc/sh/v3 v3.15.0
@@ -25,13 +25,13 @@ require (
 require (
 	github.com/0magnet/bottle v0.0.1-0.20261227191616-cd497bcd4e7d // indirect
 	github.com/0magnet/u-root v0.16.1-0.20261223200536-a9545dcd90f3 // indirect
-	github.com/0magnet/winbox-go v0.0.1-0.20261231131847-97121b0330b3 // indirect
+	github.com/0magnet/winbox-go v0.0.1-0.20270101134959-5acf23f85849 // indirect
 	github.com/benhoyt/goawk v1.34.0 // indirect
 	github.com/clipperhouse/uax29/v2 v2.7.0 // indirect
 	github.com/dustin/go-humanize v1.1.0 // indirect
 	github.com/fatih/color v1.19.0 // indirect
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
-	github.com/itchyny/gojq v0.12.21 // indirect
+	github.com/itchyny/gojq v0.12.22 // indirect
 	github.com/itchyny/timefmt-go v0.1.9 // indirect
 	github.com/ivanpirog/coloredcobra v1.0.2-0.20261108023330-9f19e1d2ab67 // indirect
 	github.com/mattn/go-colorable v0.1.16 // indirect
